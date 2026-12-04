@@ -27,6 +27,7 @@
   "alternateName": "Taekwondo Duisburg-Hamborn 2001",
   "description": "Taekwondo-Verein in Duisburg-Hamborn für Kinder ab 3 Jahren und Erwachsene. Taekwondo, Selbstverteidigung und kostenloses Probetraining.",
   "url": "https://tkd-duisburg-2001.de/",
+  "logo": "https://tkd-duisburg-2001.de/bilder/tkd-duisburg-hamborn-2001-logo.png",
   "image": "https://tkd-duisburg-2001.de/bilder/taekwondo-kinder-training-duisburg-hamborn.jpg",
   "telephone": "+49-203-55249447",
   "email": "vorstandrichter@web.de",
@@ -108,9 +109,10 @@ section{padding:90px 0}
 
 /* header */
 header.top{position:sticky;top:0;z-index:50;background:rgba(7,20,49,.95);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand svg{width:42px;height:42px;flex:none}
+.brand .logo{width:54px;height:54px;flex:none}
+footer .logo{width:110px;height:110px;margin-bottom:14px}
 .brand b{font:800 italic 18px var(--head);display:block;line-height:1.1}
 .brand small{font-size:12px;color:#9fb0d6}
 nav.main{display:flex;gap:24px;font-size:15px}
@@ -280,7 +282,7 @@ footer a{color:#fff}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="TKD Duisburg-Hamborn 2001 e.V. – Startseite">
-      <svg><use href="#taeguk"/></svg>
+      <img class="logo" src="bilder/tkd-duisburg-hamborn-2001-logo.png" width="256" height="256" alt="Logo TKD Duisburg-Hamborn 2001 e.V.">
       <span><b>TKD Duisburg-Hamborn<span class="long"> 2001 e.V.</span></b><small>Mitglied der D.T.O.</small></span>
     </a>
     <nav class="main" aria-label="Hauptnavigation">
@@ -524,6 +526,7 @@ footer a{color:#fff}
   <div class="wrap" style="position:relative">
     <div class="cols">
       <div>
+        <img class="logo" src="bilder/tkd-duisburg-hamborn-2001-logo.png" width="256" height="256" loading="lazy" alt="Logo TKD Duisburg-Hamborn 2001 e.V.">
         <h3>TKD Duisburg-Hamborn 2001 e.V.</h3>
         <p>Taekwondo-Verein für Kinder ab 3 Jahren und Erwachsene. Mitglied der Deutschen Taekwondo Organisation (D.T.O.).<br><b class="gold">Gemeinsam sind wir stark!</b></p>
       </div>
